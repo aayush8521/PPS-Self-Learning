@@ -9,12 +9,22 @@ Welcome to my repository for the **Programming Through Problem Solving (PPS)** c
 - **Course:** Programming Through Problem Solving (PPS)
 - **Branch:** Computer Science and Engineering
 - **Academic Year:** 2026–2027
+- **Github: https://github.com/aayush8521/PPS-Self-Learning
+- 
+Repository Structure & Assignments
 
-## Repository Structure
-- `assignment1A.c` – Syntax Error
-- `assignment1B.c` – Logical Error
-- `assignment1C.c` – Infinite Loop
-- `assignment2.c` – File Handling (Read and Write)
-- `assignment3.c` – Multiple Student Records
-- `README.md` – Repository Information
+**Assignment 1 (AI Assisted):**
+- `assignment1_a.c` – Syntax error fix
+- `assignment1_b.c` – Logical error fix
+- `assignment1_c.c` – Infinite loop fix
 
+**Assignment 2:**
+- `assignment2.c` – Basic File I/O (Write & Read)
+
+**Assignment 3:**
+- `assignment3.c` – Multiple Student Records Handling via Loops
+
+**Assignment 4:** GitHub Version Control Verification
+
+**Assignment 5:**
+- `assignment5.c` – AI-commented version of Assignment 3
